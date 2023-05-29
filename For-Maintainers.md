@@ -1,3 +1,7 @@
+**What to do before making a new tag (release):**
+1. Update changelogs in [`CHANGELOG.md`](https://github.com/tfuxu/Halftone/blob/main/CHANGELOG.md) and [`appdata.xml`](https://github.com/tfuxu/Halftone/blob/main/data/io.github.tfuxu.Halftone.appdata.xml.in.in)
+2. Update project's version in [`meson.build`](https://github.com/tfuxu/Halftone/blob/main/meson.build)
+
 **How to manually update translation file:**
 ```shell
 ninja -C builddir halftone-update-po

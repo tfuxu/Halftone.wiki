@@ -19,7 +19,7 @@ Convert image to a different format. Useful if the original image was saved as J
 
 ![image-adjust-size-symbolic](https://raw.githubusercontent.com/tfuxu/Halftone/main/data/icons/scalable/actions/image-adjust-size-symbolic.svg) **Image Size**
 
-Resize the image in order to better see the dithering effect. By default, `Keep aspect ratio` option is turned on, if you want to change image height independently to width, uncheck ![chain-link-symbolic](https://raw.githubusercontent.com/tfuxu/Pixely/main/data/icons/scalable/actions/chain-link-symbolic.svg) button.
+Resize the image in order to better see the dithering effect. If you want to change image height independently to width, turn off `Keep aspect ratio` switch, as it is turned on by default.
 
 > **Note**
 > It is recommended to resize high-res images, as dithering might be almost invisible on them.

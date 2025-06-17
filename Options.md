@@ -29,7 +29,7 @@ Set image contrast. To restore the original setting, set contrast to `0`.  (min:
 
 ![image-adjust-size-symbolic](https://raw.githubusercontent.com/tfuxu/Halftone/main/data/icons/scalable/actions/image-adjust-size-symbolic.svg) **Image Size**
 
-Resize the image in order to better see the dithering effect. If you want to change image height independently to width, turn off `Keep aspect ratio` switch, as it is turned on by default.
+Resize the image to increase dithering effect and save more on file size.
 
 > **Note**
 > On high-res images, dithering might be visible only after zooming in image viewer.

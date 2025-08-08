@@ -27,7 +27,7 @@ Set image contrast. To restore the original setting, set contrast to `0`.  (min:
 
 ### Image Size:
 
-![image-adjust-size-symbolic](https://raw.githubusercontent.com/tfuxu/Halftone/main/data/icons/scalable/actions/image-adjust-size-symbolic.svg) **Image Size**
+![image-adjust-size-symbolic](https://raw.githubusercontent.com/tfuxu/Halftone/main/data/icons/scalable/actions/image-adjust-size-symbolic.svg) **Width**
 
 Resize the image to increase dithering effect and save more on file size.
 
